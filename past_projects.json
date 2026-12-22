@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Sample Clinic Bot",
+        "description": "WhatsApp appointment booking, patient queries, and reminders for a clinic."
+    },
+    {
+        "name": "AI Resume Analyzer",
+        "description": "Analyzes resumes, extracts candidate skills, and compares them with job descriptions."
+    },
+    {
+        "name": "Smart Customer Support Agent",
+        "description": "An AI chatbot that answers customer questions using company documentation."
+    },
+    {
+        "name": "E-commerce Recommendation System",
+        "description": "Recommends products based on customer preferences and previous purchases."
+    },
+    {
+        "name": "Automated Invoice Processor",
+        "description": "Extracts invoice details, validates information, and generates structured reports."
+    },
+    {
+        "name": "Student Performance Predictor",
+        "description": "Uses machine learning to analyze student performance and predict academic outcomes."
+    },
+    {
+        "name": "AI Meeting Summarizer",
+        "description": "Converts meeting transcripts into summaries, action items, and key decisions."
+    },
+    {
+        "name": "Bank Fraud Detection System",
+        "description": "Identifies potentially fraudulent transactions using machine learning."
+    },
+    {
+        "name": "Intelligent Data Analyst",
+        "description": "Allows users to upload CSV files and ask natural-language questions to generate insights and charts."
+    },
+    {
+        "name": "AI Email Assistant",
+        "description": "Drafts professional emails, categorizes incoming messages, and suggests suitable replies."
+    }
+]
