@@ -6,7 +6,11 @@ Built as a take-home task for the AI/ML Engineer Intern role at Cynbit. It is a 
 
 ## How it works
 
-Enquiry -> keyword check -> TF-IDF match against sample projects -> Gemini (structured JSON) -> Pydantic validation -> cost calculated in code -> human edit -> Markdown download
+Enquiry -> keyword check -> TF-IDF match against sample projects -> Gemini (structured JSON) -> Pydantic validation -> cost calculated in code -> human edit -> Markdown download.
+
+## 🚀 Live Demo
+
+[Try Cynbit Blueprint AI](https://cynbit-blueprint-ai-xjexxzhhwmibywm49rvbze.streamlit.app/)
 
 ## Run locally
 
@@ -34,5 +38,3 @@ GEMINI_MODEL = "gemini-3.5-flash-lite"
 - The keyword check is a simple filter and can misjudge requests.
 - Estimates are drafts and need an engineer's review.
 
-## Live Demo
-https://cynbit-blueprint-ai-xjexxzhhwmibywm49rvbze.streamlit.app/
