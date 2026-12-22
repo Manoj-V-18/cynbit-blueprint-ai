@@ -16,6 +16,8 @@ The application helps transform an informal client requirement into a technical 
 - Questions requiring client clarification
 
 The main objective is to reduce manual requirement-analysis effort and make initial project planning more organized.
+This prototype targets the written blueprint stage of Cynbit's delivery process. An engineer reviews each draft before it reaches a client.
+
 
 ## 2. System Architecture and Workflow
 
