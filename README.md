@@ -33,3 +33,6 @@ GEMINI_MODEL = "gemini-3.5-flash-lite"
 - Past projects and the INR 1,000 hourly rate are made-up sample data.
 - The keyword check is a simple filter and can misjudge requests.
 - Estimates are drafts and need an engineer's review.
+
+## Live Demo
+https://cynbit-blueprint-ai-xjexxzhhwmibywm49rvbze.streamlit.app/
