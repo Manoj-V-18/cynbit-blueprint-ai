@@ -1,4 +1,3 @@
-
 import json
 import re
 from pathlib import Path
@@ -89,12 +88,16 @@ def is_software_enquiry(enquiry: str) -> bool:
 
     text = enquiry.lower()
 
+    def contains(term):
+        # Match whole words, so "app" does not match "happy".
+        return re.search(rf"\b{re.escape(term)}s?\b", text)
+
     has_software_term = any(
-        term in text for term in SOFTWARE_TERMS
+        contains(term) for term in SOFTWARE_TERMS
     )
 
     has_non_software_term = any(
-        term in text for term in NON_SOFTWARE_TERMS
+        contains(term) for term in NON_SOFTWARE_TERMS
     )
 
     # Reject clearly unrelated requests unless they
@@ -235,7 +238,7 @@ def generate(enquiry, matches):
 
     model = st.secrets.get(
         "GEMINI_MODEL",
-        "gemini-2.5-flash"
+        "gemini-3.5-flash-lite"
     )
 
     client = genai.Client(api_key=api_key)
@@ -541,6 +544,9 @@ if st.button(
         )
 
     else:
+        # Never leave an older blueprint under a new request.
+        st.session_state.pop("blueprint_text", None)
+
         try:
             with st.spinner(
                 "Analyzing requirements and generating blueprint..."
@@ -585,6 +591,9 @@ if st.button(
                     st.session_state["blueprint_text"] = (
                         to_markdown(blueprint)
                     )
+                    st.session_state["editable_blueprint"] = (
+                        st.session_state["blueprint_text"]
+                    )
 
                     st.success(
                         "Project blueprint generated successfully!"
@@ -606,7 +615,6 @@ if st.session_state.get("blueprint_text"):
 
     edited_blueprint = st.text_area(
         "Review and edit your blueprint",
-        value=st.session_state["blueprint_text"],
         height=500,
         key="editable_blueprint"
     )
